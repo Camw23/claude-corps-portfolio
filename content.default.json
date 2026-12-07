@@ -2,7 +2,7 @@
   "site": {
     "name": "Cameron Wansing",
     "headline": "I build AI tools for the places I spend my time: work, church, and my own to-do list.",
-    "intro": "I'm a college student near Kansas City working toward a career in finance. At ProAthlete, the company behind JustBats and JustGloves, I put AI to work across departments. These are a few things I've built, with what each one does and how I got there.",
+    "intro": "I'm a college student near Kansas City, headed toward a career in finance. I also work at ProAthlete, the company behind JustBats and JustGloves, where I use AI to make work faster across the company. Here are some of the things I've built, what they do, and how I made them.",
     "projectsHeading": "Projects",
     "email": "cameronwansing07@gmail.com",
     "linkedin": "https://www.linkedin.com/in/cameron-wansing",
@@ -25,33 +25,33 @@
       "year": "2026",
       "builtFor": "ProAthlete (JustBats, JustGloves)",
       "role": "Designed and built it",
-      "oneLiner": "Scans ProAthlete's online stores and gives the team one list of typos, broken links and page problems to fix.",
+      "oneLiner": "Checks ProAthlete's online stores and gives the team one list of typos, broken links and page problems to fix.",
       "cover": "",
-      "summary": "SiteWatch reads through ProAthlete's storefront pages and collects what it finds wrong into one place. Each issue has a severity, the pages it affects, and a plain-language explanation of what to change, so someone who has never seen the scan can open it and start fixing.",
-      "why": "Small mistakes on product pages are easy to miss and hard to keep track of across a large store. I wanted the team to have one current list of what needs fixing instead of finding problems one at a time.",
+      "summary": "SiteWatch goes through the pages on ProAthlete's stores and puts everything it finds wrong in one place. Each issue shows how serious it is, which pages it's on, and what to change, in plain language. Someone who has never seen it before can open it and start fixing things.",
+      "why": "Small mistakes on product pages are easy to miss, and with a store this big they're hard to keep track of. I wanted the team to have one up-to-date list instead of running into problems one at a time.",
       "process": [
         {
-          "title": "Crawl the sites",
-          "text": "A scanner crawls the store pages and records what each page contains, including its links and images."
+          "title": "Scan the sites",
+          "text": "A scanner goes through the store pages and saves what's on each one, including the links and images."
         },
         {
-          "title": "Find and rank the issues",
-          "text": "Findings are grouped into issues and ranked from critical to informational, so the most damaging problems sit at the top."
+          "title": "Sort the problems",
+          "text": "What it finds gets grouped into issues and ranked from critical to minor, so the worst problems are at the top."
         },
         {
-          "title": "Check the results by hand",
-          "text": "Before sharing anything, I reviewed flagged links and images myself. A list like this only helps if people trust what is on it."
+          "title": "Check it myself",
+          "text": "Before I shared anything, I went through the flagged links and images by hand. A list like this is only useful if people trust it."
         },
         {
           "title": "Explain each issue",
-          "text": "Every issue shows where it appears and what to do about it, written for the person fixing the page and not for the person who built the scanner."
+          "text": "Every issue says where it is and how to fix it. I wrote those for the person fixing the page, not for me."
         },
         {
           "title": "Share it with the team",
-          "text": "The results are published as a read-only site behind a shared password, with a dashboard, an issue list and a monitoring view."
+          "text": "The results are on a private site the team opens with a shared password. It has a dashboard, an issue list and a monitoring page."
         }
       ],
-      "learned": "Finding problems was the easy half. The work that mattered was making the results trustworthy and clear enough that other people would act on them.",
+      "learned": "Finding the problems was the easy part. The real work was making the results clear and trustworthy enough that people would act on them.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -60,7 +60,7 @@
         "Vercel",
         "AI coding agents"
       ],
-      "status": "Deployed for the ProAthlete team. The live tool is private to the company, and scan results are not shown here.",
+      "status": "In place for the ProAthlete team. The live tool is private, so no scan results are shown here.",
       "screenshots": [],
       "links": []
     },
@@ -72,33 +72,33 @@
       "year": "2026",
       "builtFor": "ProAthlete executives",
       "role": "Designed and built it",
-      "oneLiner": "Prepares executives for a vendor meeting with one briefing on what is selling, what is coming back, and what to ask.",
+      "oneLiner": "Gets executives ready for a vendor meeting with one page on what's selling, what's being returned, and what to ask.",
       "cover": "img/briefing-room-top.webp",
-      "summary": "Before an executive meets with a bat or glove vendor, Briefing Room puts that vendor's picture on one page: top sellers, how the latest two weeks compare with the two before, which products are rising or slowing, return reasons, margin, inventory, and suggested questions for the meeting. The same briefing can be read as a page, shown as slides, printed, or listened to.",
-      "why": "The numbers that matter before a vendor meeting live in separate sales, cost and inventory exports. I wanted an executive to be able to walk in prepared after a few minutes of reading.",
+      "summary": "Before an executive meets with a bat or glove vendor, Briefing Room puts everything about that vendor on one page: the top sellers, how the last two weeks compare with the two before, which products are picking up or slowing down, why items get returned, margin, inventory, and questions to bring to the meeting. You can read it as a page, show it as slides, print it, or listen to it.",
+      "why": "The numbers you need before a vendor meeting are spread across separate sales, cost and inventory reports. I wanted someone to be able to read for a few minutes and walk in ready.",
       "process": [
         {
-          "title": "Start from the meeting",
-          "text": "I worked backward from what someone needs to know walking into a vendor meeting, and let that decide the sections of the briefing."
+          "title": "Start with the meeting",
+          "text": "I started with what someone needs to know walking into the room and built the briefing around that."
         },
         {
-          "title": "Build a pilot on my own computer",
-          "text": "The first version ran locally. It imports the company's exports, asks for the date range each one covers, and builds the briefing from them."
+          "title": "Build a first version on my laptop",
+          "text": "The first version ran on my own computer. You give it the company's reports and the dates they cover, and it builds the briefing."
         },
         {
-          "title": "Rebuild it when the files were lost",
-          "text": "I started the project in one AI tool and switched partway through. The original files could not be recovered, so I rebuilt the whole pilot from my written description of how it should work."
+          "title": "Rebuild it after losing the files",
+          "text": "I started this in one AI tool and switched to another partway through. The original files couldn't be recovered, so I rebuilt the whole thing from my written description of how it should work."
         },
         {
-          "title": "Move the data somewhere safe",
-          "text": "With approval, I moved storage to a hosted database with access locked down, so the briefing no longer depended on one laptop."
+          "title": "Move the data somewhere safer",
+          "text": "Once I had approval, I moved the data into a locked-down online database so it didn't all depend on one laptop."
         },
         {
-          "title": "Publish a sample anyone can open",
-          "text": "The public version uses made-up figures and says so on every page, so I can show how it works without showing company numbers."
+          "title": "Make a sample anyone can open",
+          "text": "The public version uses made-up numbers and says so on the page. That lets me show how it works without showing company data."
         }
       ],
-      "learned": "Waiting on other people for data was the slowest part of the project. Building against sample data meant the tool was ready when the real exports arrived.",
+      "learned": "The slowest part was waiting on other people for data. Building with sample data first meant the tool was ready when the real reports came in.",
       "stack": [
         "Python",
         "SQLite",
@@ -106,15 +106,15 @@
         "Vercel",
         "AI coding agents"
       ],
-      "status": "Pilot. The sample version is public with made-up figures. The version that holds company data is private.",
+      "status": "Still a pilot. The sample version is public and uses made-up numbers. The version with company data is private.",
       "screenshots": [
         {
           "src": "img/briefing-room-top.webp",
-          "caption": "The sample briefing, opening with the short version. Every figure is made up."
+          "caption": "The sample briefing, starting with the short version. Every number is made up."
         },
         {
           "src": "img/briefing-room-sales.webp",
-          "caption": "Daily sales for the latest two weeks against the two before, then by vendor and category"
+          "caption": "Daily sales for the last two weeks next to the two before, then by vendor and category"
         }
       ],
       "links": [
@@ -134,31 +134,31 @@
       "role": "Designed and built it",
       "oneLiner": "Turns my church's sermons into a searchable library of summaries, topics and Bible passages.",
       "cover": "img/biblegraph-home.webp",
-      "summary": "Zion BibleGraph is a public site where anyone at my church can revisit a sermon, read a clear summary, follow a topic across messages, or see every sermon that used a given Bible passage. Topics link to the passages used to teach them, with the sermon evidence behind each connection.",
-      "why": "I had two years of sermon and Bible study notes that were hard to search, revisit or share. It started as a personal notes vault, and I turned it into a site so other people could use it too.",
+      "summary": "Zion BibleGraph is a public site where anyone at my church can go back to a sermon, read a short summary, follow a topic across different messages, or see every sermon that used a certain Bible passage. Each topic links to the passages used to teach it, and you can see the part of the sermon behind each link.",
+      "why": "I had two years of sermon notes I couldn't search. I wanted a way to study my church's sermons, and nothing like it existed, so I built it from scratch. I put a ton of hours into it, and it never once felt like work.",
       "process": [
         {
-          "title": "Pull in the sermons",
-          "text": "The pipeline reads the church's public podcast feed and downloads each new message."
+          "title": "Bring in the sermons",
+          "text": "The system reads the church's public podcast feed and downloads each new message."
         },
         {
-          "title": "Transcribe the audio",
-          "text": "Each recording is split into segments and transcribed with an AI speech model. I compare segment coverage against the length of the original recording."
+          "title": "Turn the audio into text",
+          "text": "Each recording is split into pieces and transcribed by AI. I check that the pieces add up to the full length of the recording so nothing gets skipped."
         },
         {
           "title": "Summarize and connect",
-          "text": "AI drafts a summary and pulls out the topics, speakers, series and Bible references. Quotations in each summary are checked against the transcript."
+          "text": "AI writes a first-draft summary and pulls out the topics, speakers, series and Bible references. Any quote in a summary is checked against the transcript."
         },
         {
-          "title": "Publish as linked pages",
-          "text": "Every sermon, topic, passage, speaker and series becomes its own page, linked to the others and published as a static site."
+          "title": "Publish it as linked pages",
+          "text": "Every sermon, topic, passage, speaker and series gets its own page, and they all link to each other."
         },
         {
-          "title": "Verify before it goes live",
-          "text": "Automated tests and a link check run before each update, so a new batch of sermons can't quietly break the library."
+          "title": "Test before it goes live",
+          "text": "Automatic tests and a link check run before every update, so adding new sermons can't quietly break the site."
         }
       ],
-      "learned": "AI projects are strongest when they help a real community reach something valuable. I also learned to label AI-assisted summaries honestly and point people back to the original message.",
+      "learned": "AI projects are at their best when they help real people get to something they already care about. I also learned to be upfront that the summaries are AI-assisted and to point people back to the original sermon.",
       "stack": [
         "Python",
         "AI transcription",
@@ -168,7 +168,7 @@
         "GitHub",
         "Vercel"
       ],
-      "status": "Live and public, with new sermons added in batches.",
+      "status": "Live and public. I add new sermons in batches.",
       "screenshots": [
         {
           "src": "img/biblegraph-home.webp",
@@ -176,7 +176,7 @@
         },
         {
           "src": "img/biblegraph-sermon.webp",
-          "caption": "A sermon page: the main idea, with the themes and passages it connects to"
+          "caption": "A sermon page with the main idea and the themes and passages it connects to"
         },
         {
           "src": "img/biblegraph-topics.webp",
@@ -198,33 +198,33 @@
       "year": "2026",
       "builtFor": "TJ Blends, a barber in Excelsior Springs, Missouri",
       "role": "Designed and built it",
-      "oneLiner": "A booking website and installable phone app for a local barber, with one side for his customers and one for running the shop.",
+      "oneLiner": "A booking website and phone app for a local barber, with one side for his customers and one for running the shop.",
       "cover": "img/tj-blends-home.webp",
-      "summary": "Customers can see services and prices, pick a time, and reschedule or cancel on their own. The barber gets a day and week calendar, client notes, cash bookings, products and stock, a loyalty program, and reports. Payments run through Stripe, and the app can be installed on a phone like a regular app.",
-      "why": "I built it for Tay, a local barber, so his clients can book him directly from their phones in his own app.",
+      "summary": "Customers can see services and prices, pick a time, and reschedule or cancel on their own. Tay gets a daily and weekly calendar, client notes, cash bookings, products, a loyalty program and reports. Payments go through Stripe, and customers can add it to their phone like a regular app.",
+      "why": "I built it for Tay, a local barber, so his clients can book him straight from their phones in an app that's his.",
       "process": [
         {
-          "title": "Map both sides",
-          "text": "I laid out what a customer needs to do and what the barber needs to see, since the two use the same bookings in very different ways."
+          "title": "Plan both sides",
+          "text": "I mapped out what a customer needs to do and what Tay needs to see. They use the same bookings in very different ways."
         },
         {
-          "title": "Build the booking flow",
-          "text": "Services, availability, booking requests, rescheduling and cancellations came first, because nothing else matters if booking is awkward."
+          "title": "Build booking first",
+          "text": "Services, open times, booking, rescheduling and canceling came first. If booking is a hassle, nothing else matters."
         },
         {
           "title": "Add the shop tools",
-          "text": "Then the barber's side: calendar, client notes, products, loyalty and reports."
+          "text": "Then I built Tay's side: the calendar, client notes, products, loyalty and reports."
         },
         {
           "title": "Keep a practice version",
-          "text": "A separate demo runs with simulated payments, so the app can be tried without touching real money or real appointments."
+          "text": "There's a separate demo with fake payments, so anyone can try the app without touching real money or real appointments."
         },
         {
-          "title": "Work through the launch checklist",
-          "text": "Taking real payments depends on the shop's business and payment setup being verified, so the site is open to explore while that finishes."
+          "title": "Finish the launch steps",
+          "text": "Taking real payments has to wait until the shop's business and payment accounts are verified. Until then, people can look around the site."
         }
       ],
-      "learned": "Building for someone else's business is different from building for myself. The app is only finished when it works the way he runs his shop, including the parts I can't speed up.",
+      "learned": "Building for someone else's business is different from building for myself. It isn't done until it fits how he runs his shop, including the parts I can't speed up.",
       "stack": [
         "Installable web app",
         "Stripe",
@@ -232,7 +232,7 @@
         "D1 database",
         "AI coding agents"
       ],
-      "status": "Live to explore at booktjblends.com. Online reservations open once the shop's payment setup is complete.",
+      "status": "Live at booktjblends.com to look around. Online booking opens once the shop's payment setup is finished.",
       "screenshots": [
         {
           "src": "img/tj-blends-home.webp",
@@ -257,34 +257,34 @@
       "kind": "Mac app for tasks and time",
       "year": "2026",
       "builtFor": "Myself",
-      "role": "Designed and directed the build",
-      "oneLiner": "A Mac task manager that turns my projects into quests, styled after World of Warcraft's quest log.",
+      "role": "Designed it and directed the build",
+      "oneLiner": "A Mac app that turns my projects into quests, styled after the quest log in World of Warcraft.",
       "cover": "img/questline-concept.webp",
-      "summary": "Questline is a native Mac app for projects, tasks and time. Each project is broken into steps, and a small tracker window floats on the desktop showing the three or four quests I can start right now. It times the work, compares my estimates with what happened, and plans the day around my calendar with room left for leisure and open time.",
-      "why": "Between school, work, my resale businesses and church, I have a lot of projects running at once. I play World of Warcraft, and I wanted my real work to feel like its quest log: a short list of things I can start right now.",
+      "summary": "Questline is a Mac app for my projects, tasks and time. Every project is broken into steps, and a small window sits on my desktop showing the three or four quests I can start right now. It times my work, shows how my estimates compare with how long things really took, and plans my day around my calendar while leaving room for free time.",
+      "why": "Between school, work, my resale businesses and church, I always have a lot going on. I play World of Warcraft, and I wanted my real work to feel like its quest log: a short list of things I can start right now.",
       "process": [
         {
-          "title": "Write the full spec first",
-          "text": "I started with a long written description of how the app should behave, including what it should never do, such as punishing scores or writing to calendars it doesn't own."
+          "title": "Write the plan first",
+          "text": "I started with a long written description of how the app should work, including what it should never do, like punish me with scores or write to calendars it doesn't own."
         },
         {
-          "title": "Explore four visual directions",
-          "text": "I generated four design concepts and kept all of them as selectable themes. Parchment Quest Log, the Warcraft-inspired one, is the default."
+          "title": "Try four different looks",
+          "text": "I made four design concepts and kept all of them as themes you can switch between. The Warcraft-style one, Parchment Quest Log, is the default."
         },
         {
-          "title": "Build in increments with an AI coding agent",
-          "text": "The app was built one slice at a time in Swift, each with its own tests and a written record of what was verified and what was still open."
+          "title": "Build it piece by piece",
+          "text": "An AI coding agent built the app in small pieces. Each piece had its own tests and notes on what was confirmed working and what wasn't yet."
         },
         {
-          "title": "Connect Google Calendar carefully",
-          "text": "It reads my personal, school and work calendars but only writes to one calendar it created. I verified that with a real create, move and delete round trip."
+          "title": "Connect my calendar carefully",
+          "text": "It reads my personal, school and work calendars but only writes to one calendar that it created. I tested that by creating, moving and deleting a real event."
         },
         {
           "title": "Use it every day",
-          "text": "I run my own days in it, and each rough edge I hit becomes the next change, like pasting a numbered list to add a whole project's steps at once."
+          "text": "I run my own days in it. Every time something annoys me, that becomes the next fix, like being able to paste a numbered list to add all of a project's steps at once."
         }
       ],
-      "learned": "Writing down exactly what I wanted, and what counted as done, mattered more than any single prompt. The honest verification notes kept me from believing something worked before it did.",
+      "learned": "Writing down exactly what I wanted, and what \"done\" meant, mattered more than any single prompt. Keeping honest notes on what was tested kept me from thinking something worked before it did.",
       "stack": [
         "Swift",
         "SwiftUI",
@@ -292,11 +292,11 @@
         "Google Calendar API",
         "AI coding agents"
       ],
-      "status": "Installed and in daily use on my Mac. It is a personal app and is not distributed.",
+      "status": "Installed on my Mac and used every day. It's a personal app, so it isn't available to download.",
       "screenshots": [
         {
           "src": "img/questline-concept.webp",
-          "caption": "Design concept for the Parchment Quest Log theme, used as the visual target for the app"
+          "caption": "The design concept for the Parchment Quest Log theme, which the app was built to match"
         }
       ],
       "links": []
@@ -308,34 +308,34 @@
       "kind": "iPad control panel for my desk",
       "year": "2026",
       "builtFor": "Myself",
-      "role": "Designed and directed the build",
-      "oneLiner": "Turns the iPad on my desk into a control panel for my Mac: one tap sets up my screens for studying, work or piano practice.",
+      "role": "Designed it and directed the build",
+      "oneLiner": "Turns the iPad on my desk into a control panel for my Mac. One tap sets up my screens for studying, work or piano practice.",
       "cover": "img/desk-hub-home.webp",
-      "summary": "Desk Hub is a dashboard that runs on a docked iPad next to my laptop and two monitors. It has four modes (School, Work, Personal and Multitask), each with its own shortcuts, plus the time, weather, today's calendar, class deadlines and to-dos. A small helper app on the Mac listens for taps from the iPad and opens the right apps and browser windows on the right screens. Sessions bundle that into one button: a study session opens my course site, email and documents, starts a timer, and warns me about anything coming up on my calendar.",
-      "why": "My day switches between school, work and personal projects on the same three screens, and setting up the right windows every time was slow. I wanted one tap.",
+      "summary": "Desk Hub is a dashboard that runs on an iPad docked next to my laptop and two monitors. It has four modes (School, Work, Personal and Multitask), and each one has its own shortcuts. It also shows the time, weather, today's calendar, class deadlines and my to-dos.\n\nA small helper app on my Mac waits for taps from the iPad and opens the right apps and windows on the right screens. Sessions put all of that behind one button. A study session opens my class site, email and documents, starts a timer, and warns me if something is coming up on my calendar.",
+      "why": "My day jumps between school, work and personal projects on the same three screens, and setting up the right windows every time was slow. I wanted to do it with one tap.",
       "process": [
         {
-          "title": "Choose a look",
-          "text": "I compared ten visual themes and picked a dark green and gold one as the default, keeping three others to try."
+          "title": "Pick a look",
+          "text": "I compared ten themes and chose a dark green and gold one as the default. I kept three others to try later."
         },
         {
-          "title": "Build the dashboard and its modes",
-          "text": "Each mode got its own set of shortcuts, with the layout rearrangeable like a tablet home screen."
+          "title": "Build the dashboard and modes",
+          "text": "Each mode got its own shortcuts, and the layout can be rearranged like an iPad home screen."
         },
         {
           "title": "Connect the iPad to the Mac",
-          "text": "A helper app on the Mac receives commands from the iPad and places apps and windows across the three screens. It can be switched off with one toggle."
+          "text": "A helper app on the Mac takes commands from the iPad and puts apps and windows on the right screens. One switch turns it off."
         },
         {
           "title": "Add sessions",
-          "text": "Study, work, reselling and piano practice sessions each open what that activity needs, with an optional timer and breaks."
+          "text": "Study, work, reselling and piano practice each open what I need for that activity, with an optional timer and breaks."
         },
         {
-          "title": "Design out the failures first",
-          "text": "Before using it daily, I had the likely problems listed and handled: the Mac being offline, a command arriving late, duplicate windows, and opening the wrong account."
+          "title": "Plan for what could go wrong",
+          "text": "Before I started using it every day, I listed the things most likely to go wrong and handled them: the Mac being offline, a tap arriving late, duplicate windows, and opening the wrong account."
         }
       ],
-      "learned": "Spending extra time up front on what could go wrong was worth it. A tool I use many times a day has to work every time or I stop reaching for it.",
+      "learned": "The extra time I spent on what could go wrong was worth it. If a tool I use all day fails even sometimes, I stop using it.",
       "stack": [
         "Web app",
         "Mac helper app",
@@ -345,11 +345,11 @@
         "Notion",
         "Smart light API"
       ],
-      "status": "Built for my own desk. It is tied to my Mac and my accounts, so there is no public version to try.",
+      "status": "Built for my own desk. It's tied to my Mac and my accounts, so there isn't a public version to try.",
       "screenshots": [
         {
           "src": "img/desk-hub-home.webp",
-          "caption": "School mode before any accounts are connected, with the timer, shortcuts and study session"
+          "caption": "School mode before any accounts are connected, showing the timer, shortcuts and study session"
         }
       ],
       "links": []
@@ -361,34 +361,34 @@
       "kind": "Recruiting and study dashboard",
       "year": "2026",
       "builtFor": "Myself",
-      "role": "Designed and directed the build",
-      "oneLiner": "A 12-week dashboard I built to run my own investment banking preparation: technical study, networking, applications and transfer planning.",
+      "role": "Designed it and directed the build",
+      "oneLiner": "A 12-week dashboard I built to run my own investment banking prep: studying, networking, applications and transfer planning.",
       "cover": "img/ib-sprint-home.webp",
-      "summary": "The Command Center ranks the most valuable things to do each day across technical study, relationships, applications, interviews and transfer steps. Behind it are a networking tracker, an application pipeline, a 26-lesson technical curriculum with 75 original practice questions, mock interviews, a transfer checklist, and a scored weekly review. The public demo runs on fictional records.",
-      "why": "I'm aiming at investment banking from a community college, so I have to organize my own preparation. I wanted one place that told me the highest-return thing to do next.",
+      "summary": "The Command Center shows me the most important things to do each day across studying, networking, applications, interviews and transferring. Behind it are a networking tracker, an application tracker, 26 technical lessons with 75 original practice questions, mock interviews, a transfer checklist and a scored weekly review. The public demo uses made-up people and deadlines.",
+      "why": "I'm going after investment banking from a community college, so I have to organize my own prep. I wanted one place that tells me the most valuable thing to do next.",
       "process": [
         {
-          "title": "Define the sprint",
-          "text": "I set a fixed 12-week window and decided what counted as progress in each area before building anything."
+          "title": "Set the sprint",
+          "text": "I picked a fixed 12 weeks and decided what counted as progress in each area before building anything."
         },
         {
-          "title": "Write the rules for priorities",
-          "text": "The daily ranking follows written rules: overdue work, near deadlines, neglected areas and relationship timing."
+          "title": "Write the rules",
+          "text": "The daily ranking follows rules I wrote down: overdue work, upcoming deadlines, areas I've been neglecting, and when to follow up with people."
         },
         {
-          "title": "Build the curriculum",
-          "text": "The lessons and practice questions are original, with tracking for accuracy, confidence and weak topics."
+          "title": "Build the lessons",
+          "text": "The lessons and practice questions are original. The app tracks my accuracy, my confidence and my weak topics."
         },
         {
-          "title": "Set limits on automation",
-          "text": "The networking tracker never sends messages, scrapes profiles or stores passwords. It tracks what I do myself."
+          "title": "Limit the automation",
+          "text": "The networking tracker never sends messages, scrapes profiles or stores passwords. It only tracks what I do myself."
         },
         {
           "title": "Test it and add a demo",
-          "text": "Automated tests cover the app, and a demo mode with fictional people lets anyone look around without an account."
+          "text": "Automatic tests cover the app, and a demo mode with made-up people lets anyone look around without an account."
         }
       ],
-      "learned": "Building the tool forced me to define what good preparation looks like before I started doing it.",
+      "learned": "Building it made me figure out what good prep looks like before I started doing it.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -397,11 +397,11 @@
         "Vitest",
         "Playwright"
       ],
-      "status": "Live, with a public demo mode that uses fictional records.",
+      "status": "Live. The public demo uses made-up records.",
       "screenshots": [
         {
           "src": "img/ib-sprint-home.webp",
-          "caption": "The Command Center in demo mode. The names and deadlines are fictional."
+          "caption": "The Command Center in demo mode. The names and deadlines are made up."
         }
       ],
       "links": [
@@ -419,33 +419,33 @@
       "year": "2026",
       "builtFor": "Small service businesses",
       "role": "Designed and built it",
-      "oneLiner": "Texts back the customers a small business misses on the phone, finds out what they need, and hands the owner a ready lead.",
+      "oneLiner": "Texts back the customers a small business misses on the phone, finds out what they need, and sends the owner a ready lead.",
       "cover": "",
-      "summary": "When a call to the business goes unanswered, CallCatch sends a text to the caller, asks one question at a time to learn what they need, and notifies the owner once the lead is ready. Each business has its own number and its own dashboard of leads. Callers must consent before any text is sent, and they can opt out at any time.",
-      "why": "Local service businesses lose work because calls arrive while the owner is on a job, driving, or with a customer.",
+      "summary": "When a business misses a call, CallCatch texts the caller, asks one question at a time to find out what they need, and lets the owner know when the lead is ready. Each business gets its own phone number and its own list of leads. Callers have to agree before any text is sent, and they can opt out at any time.",
+      "why": "Local service businesses lose work because calls come in while the owner is on a job, driving, or with a customer.",
       "process": [
         {
-          "title": "Map the call",
-          "text": "I traced what happens from the moment a call comes in to the moment the owner hears about the lead, and built each step around that path."
+          "title": "Map out the call",
+          "text": "I followed what happens from the moment a call comes in to the moment the owner hears about the lead, and built each step along that path."
         },
         {
-          "title": "Put consent first",
-          "text": "No follow-up text goes out without the caller's consent, and opt-out replies are honored before anything else runs."
+          "title": "Ask permission first",
+          "text": "No text goes out unless the caller agreed to it, and opt-outs are handled before anything else."
         },
         {
-          "title": "Keep the AI narrow",
-          "text": "The assistant asks one focused question at a time and only gathers what the owner needs. A fixed rule, not the AI, decides when a lead is ready."
+          "title": "Keep the AI focused",
+          "text": "The assistant asks one question at a time and only collects what the owner needs. A fixed rule decides when a lead is ready, not the AI."
         },
         {
-          "title": "Separate each business's data",
-          "text": "Every business sees only its own leads, enforced in the database."
+          "title": "Keep each business separate",
+          "text": "Every business can only see its own leads."
         },
         {
-          "title": "Guard against duplicates",
-          "text": "A message that arrives twice is handled once, and the owner is notified exactly once per lead."
+          "title": "Prevent duplicates",
+          "text": "If the same message arrives twice, it's only handled once, and the owner gets one notification per lead."
         }
       ],
-      "learned": "Most of the work in a product that texts real people is the part nobody sees: consent, opt-outs, and making sure nothing sends twice.",
+      "learned": "Most of the work in a product that texts real people is the part nobody sees: getting permission, handling opt-outs, and making sure nothing sends twice.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -455,7 +455,7 @@
         "Stripe",
         "Vercel"
       ],
-      "status": "Built and tested as a product foundation. The public site is currently paused.",
+      "status": "Built and tested. The public site is paused right now.",
       "screenshots": [],
       "links": []
     },

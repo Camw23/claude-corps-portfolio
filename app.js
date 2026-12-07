@@ -219,11 +219,11 @@
     // links
     const links = p.links || (p.links = []);
     const linkArea = state.editing
-      ? h("section", { class: "block" }, h("h2", {}, "Links"), h("p", { class: "hint" }, "Buttons shown at the end of the page, for a live site or demo."),
+      ? h("section", { class: "settings top-links-edit" }, h("h2", {}, "Buttons"), h("p", { class: "hint" }, "Shown at the top of the page, for a live site or demo."),
           links.map((_, j) => h("div", { class: "link-edit" }, field("Button text", `${base}.links.${j}.label`, "Open the live site"), field("Web address", `${base}.links.${j}.url`, "https://…"), tool("Remove", () => { links.splice(j, 1); markDirty(); render(); }, "danger"))),
           tool("Add link", () => { links.push({ label: "", url: "" }); markDirty(); render(); }, "add"))
-      : links.filter((l) => safeUrl(l.url) && l.label).length > 0 && h("section", { class: "block cta" }, h("h2", {}, "See it"),
-          h("p", {}, links.filter((l) => safeUrl(l.url) && l.label).map((l) => h("a", { class: "button", href: safeUrl(l.url), rel: "noopener", target: "_blank" }, l.label, h("span", { class: "sr" }, " (opens in a new tab)")))));
+      : links.filter((l) => safeUrl(l.url) && l.label).length > 0 && h("p", { class: "cta" },
+          links.filter((l) => safeUrl(l.url) && l.label).map((l, n) => h("a", { class: n ? "button quiet" : "button", href: safeUrl(l.url), rel: "noopener", target: "_blank" }, l.label, h("span", { class: "sr" }, " (opens in a new tab)"))));
 
     const next = c.projects.filter((q) => q.slug !== slug && (state.editing || q.published !== false));
     const after = next.length ? (c.projects.slice(i + 1).find((q) => next.includes(q)) || next[0]) : null;
@@ -243,6 +243,7 @@
           text("p", `${base}.kind`, { cls: "meta", placeholder: "What kind of thing it is" }),
           text("h1", `${base}.title`, { placeholder: "Project name" }),
           text("p", `${base}.oneLiner`, { cls: "lede", placeholder: "One sentence on what it does" })),
+        linkArea,
         h("dl", { class: "facts" }, fact("Built for", `${base}.builtFor`, "Who uses it"), fact("My role", `${base}.role`, "What you did"), fact("Year", `${base}.year`, "Year"), fact("Status", `${base}.status`, "Where it stands today")),
         gallery,
         h("div", { class: "prose" },
@@ -250,8 +251,7 @@
           section("Why I built it", text("p", `${base}.why`, { placeholder: "The problem that started it", multiline: true })),
           section("How I built it", processList),
           section("What I learned", text("p", `${base}.learned`, { placeholder: "What you took away from it", multiline: true })),
-          section("Built with", stackList),
-          linkArea),
+          section("Built with", stackList)),
         projectSettings,
         after && h("p", { class: "next" }, h("span", {}, "Next project"), h("a", { href: `#/p/${after.slug}` }, after.title))),
       footer());
